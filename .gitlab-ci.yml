@@ -14,7 +14,7 @@
    script:
      - gem install jekyll -v 4.2.2
      - gem install bundler -v 1.17.3
-     - gem install minima
+     - gem install minima -v 2.5.1
      - bundle exec jekyll build -d public/ --trace --future
    artifacts:
      paths:
